@@ -1,0 +1,53 @@
+{
+  "北京信息职业技术学院": {
+    "base_url": "https://jwxt.vpn.bitc.edu.cn/",
+    "school_name": "北京信息职业技术学院",
+    "school_code": "bitc",
+    "requires_captcha": false,
+    "description": "北京信息职业技术学院教务系统",
+    "urls": {
+      "login": "xtgl/login_slogin.html",
+      "key": "xtgl/login_getPublicKey.html",
+      "kaptcha": "kaptcha",      
+      "info": "xsxxxggl/xsxxwh_cxCkDgxsxx.html?gnmkdm=N100801",
+      "grade": "cjcx/cjcx_cxXsgrcj.html?doType=query&gnmkdm=N305005",
+      "grade_detail": "cjcx/cjcx_cxXsKccjList.html?gnmkdm=N305007&layout=default",
+      "exam": "kwgl/kscx_cxXsksxxIndex.html?doType=query&gnmkdm=N358105",
+      "schedule": "kbcx/xskbcx_cxXsgrkb.html?gnmkdm=N2151",
+      "schedule_index": "kbcx/xskbcx_cxXskbcxIndex.html?gnmkdm=N2151&layout=default",
+      "academia": "xsxy/xsxyqk_cxXsxyqkIndex.html?gnmkdm=N105515&layout=default",
+      "academia_info": "xsxy/xsxyqk_cxJxzxjhxfyqKcxx.html?gnmkdm=N105515",
+      "notifications": "xtgl/index_cxDbsy.html?doType=query",
+      "selected_courses": "xsxk/zzxkyzb_cxZzxkYzbChoosedDisplay.html?gnmkdm=N253512",
+      "block_courses_index": "xsxk/zzxkyzb_cxZzxkYzbIndex.html?gnmkdm=N253512&layout=default",
+      "block_courses": "xsxk/zzxkyzb_cxZzxkYzbPartDisplay.html?gnmkdm=N253512",
+      "course_classes": "xsxk/zzxkyzbjk_cxJxbWithKchZzxkYzb.html?gnmkdm=N253512",
+      "select_course": "xsxk/zzxkyzb_xkBcZyZzxkYzb.html?gnmkdm=N253512",        
+      "drop_course": "xsxk/zzxkyzb_tuikBcZzxkYzb.html?gnmkdm=N253512",
+      "evaluate": "xspjgl/xspj_cxXspjIndex.html?doType=query&gnmkdm=N401605",
+      "evaluate_detail": "xspjgl/xspj_cxXspjDisplay.html?gnmkdm=N401605",
+      "evaluate_submit": "xspjgl/xspj_tjXspj.html?gnmkdm=N401605",
+      "evaluate_save": "xspjgl/xspj_bcXspj.html?gnmkdm=N401605",
+      "schedule_pdf": "kbdy/bjkbdy_cxXnxqsfkz.html?gnmkdm=N2151",
+      "academia_pdf": "bysxxcx/xscjzbdy_dyXscjzbView.html"
+    },
+    "parameters": {
+      "grade_year_offset": -1,
+      "term_mapping": {
+        "1": "",
+        "2": "12"
+      },
+      "term_formula": "term ** 2 * 3",
+      "default_params": {
+        "jg_id": "14",
+        "zyh_id": "1401",
+        "zyfx_id": "wfx",
+        "bh_id": "124140102",
+        "xqh_id": "1",
+        "xkxskcgskg": "1",
+        "kklxdm": "10",
+        "xkkz_id": "376AC1914F6D7A4EE0630AECC1DAD910"
+      }
+    }
+  }
+}
